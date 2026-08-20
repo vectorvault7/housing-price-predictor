@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.pkl
+housing.xlsx
+input.csv
+output.csv
+.env
